@@ -1,4 +1,4 @@
-# 🛡️ FraudShield AI
+#  FraudShield AI
 
 FraudShield-AI is a Machine Learning web application that detects **fraudulent credit card transactions** using a trained **Random Forest classifier**. The application allows users to input transaction features and instantly determine whether a transaction is **legitimate or fraudulent**, along with a **fraud risk probability score**.
 
